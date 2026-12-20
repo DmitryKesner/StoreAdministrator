@@ -1,0 +1,108 @@
+
+.app-root {
+    -fx-background-color: #f4f6fa;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+.sidebar {
+    -fx-background-color: #17243a;
+}
+
+.brand {
+    -fx-text-fill: white;
+    -fx-font-size: 21px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 24 0;
+}
+
+.menu-caption {
+    -fx-text-fill: #91a0b8;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 6 8;
+}
+
+.menu-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #d9e1ed;
+    -fx-font-size: 14px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 12 14;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.menu-button:hover {
+    -fx-background-color: #293a55;
+    -fx-text-fill: white;
+}
+
+.sidebar-footer {
+    -fx-text-fill: #91a0b8;
+    -fx-font-size: 11px;
+    -fx-padding: 12 0 0 0;
+}
+
+.main-area {
+    -fx-background-color: #f4f6fa;
+}
+
+.top-bar {
+    -fx-padding: 0 0 18 0;
+    -fx-border-color: transparent transparent #e1e6ef transparent;
+}
+
+.page-title {
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #17243a;
+}
+
+.page-subtitle {
+    -fx-font-size: 13px;
+    -fx-text-fill: #778398;
+}
+
+.section-title {
+    -fx-font-size: 19px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #17243a;
+}
+
+.dashboard {
+    -fx-padding: 4 0 0 0;
+}
+
+.stat-card {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-border-color: #e6eaf1;
+    -fx-border-radius: 12;
+    -fx-padding: 20;
+    -fx-min-height: 145;
+}
+
+.card-caption {
+    -fx-text-fill: #778398;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.card-number {
+    -fx-text-fill: #17243a;
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+}
+
+.card-description {
+    -fx-text-fill: #778398;
+    -fx-font-size: 12px;
+}
+
+.welcome-card {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-border-color: #e6eaf1;
+    -fx-border-radius: 12;
+    -fx-padding: 24;
+}

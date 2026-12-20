@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Priority?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane
+        xmlns="http://javafx.com/javafx/21"
+        xmlns:fx="http://javafx.com/fxml/1"
+        fx:controller="com.pfas.MainController"
+        stylesheets="@styles.css"
+        prefWidth="1100"
+        prefHeight="700">
+
+    <left>
+        <VBox
+                prefWidth="230"
+                spacing="12"
+                style="-fx-background-color: #172033; -fx-padding: 25;">
+
+            <Label
+                    text="STORE ADMIN"
+                    style="-fx-text-fill: white;
+                           -fx-font-size: 22px;
+                           -fx-font-weight: bold;"/>
+
+            <Label
+                    text="Панель управления"
+                    style="-fx-text-fill: #94a3b8;
+                           -fx-font-size: 13px;"/>
+
+            <Region prefHeight="25"/>
+
+            <Button
+                    text="Главная"
+                    onAction="#showDashboard"
+                    maxWidth="Infinity"
+                    styleClass="menu-button"/>
+
+            <Button
+                    text="Товары"
+                    onAction="#showProducts"
+                    maxWidth="Infinity"
+                    styleClass="menu-button"/>
+
+            <Button
+                    text="Продавцы"
+                    onAction="#showSellers"
+                    maxWidth="Infinity"
+                    styleClass="menu-button"/>
+
+            <Button
+                    text="Магазины"
+                    onAction="#showStore"
+                    maxWidth="Infinity"
+                    styleClass="menu-button"/>
+
+            <Button
+                    text="Отчёт"
+                    onAction="#showReport"
+                    maxWidth="Infinity"
+                    styleClass="menu-button"/>
+
+            <Button
+                    text="Импорт XML"
+                    onAction="#importXml"
+                    maxWidth="Infinity"
+                    styleClass="menu-button"/>
+
+            <Button
+                    text="Экспорт XML"
+                    onAction="#exportXml"
+                    maxWidth="Infinity"
+                    styleClass="menu-button"/>
+
+            <Region VBox.vgrow="ALWAYS"/>
+
+            <Label
+                    text="Store Administrator"
+                    style="-fx-text-fill: #64748b;
+                           -fx-font-size: 12px;"/>
+
+        </VBox>
+    </left>
+
+    <center>
+        <StackPane
+                fx:id="contentArea"
+                style="-fx-background-color: #f3f6fb;">
+
+            <VBox
+                    fx:id="dashboard"
+                    spacing="25"
+                    style="-fx-padding: 30;">
+
+                <Label
+                        text="Главная"
+                        styleClass="section-title"
+                        style="-fx-font-size: 28px;
+                               -fx-font-weight: bold;"/>
+
+                <Label
+                        text="Общая информация о магазине"
+                        style="-fx-text-fill: #64748b;
+                               -fx-font-size: 14px;"/>
+
+                <HBox spacing="20">
+
+                    <VBox
+                            spacing="12"
+                            HBox.hgrow="ALWAYS"
+                            style="-fx-background-color: white;
+                                   -fx-padding: 25;
+                                   -fx-background-radius: 12;">
+
+                        <Label
+                                text="Товары"
+                                style="-fx-text-fill: #64748b;
+                                       -fx-font-size: 15px;"/>
+
+                        <Label
+                                fx:id="productsCountLabel"
+                                text="0"
+                                style="-fx-text-fill: #2563eb;
+                                       -fx-font-size: 36px;
+                                       -fx-font-weight: bold;"/>
+
+                        <Label
+                                text="Товарных позиций"
+                                style="-fx-text-fill: #94a3b8;
+                                       -fx-font-size: 12px;"/>
+
+                    </VBox>
+
+                    <VBox
+                            spacing="12"
+                            HBox.hgrow="ALWAYS"
+                            style="-fx-background-color: white;
+                                   -fx-padding: 25;
+                                   -fx-background-radius: 12;">
+
+                        <Label
+                                text="Продавцы"
+                                style="-fx-text-fill: #64748b;
+                                       -fx-font-size: 15px;"/>
+
+                        <Label
+                                fx:id="sellersCountLabel"
+                                text="0"
+                                style="-fx-text-fill: #16a34a;
+                                       -fx-font-size: 36px;
+                                       -fx-font-weight: bold;"/>
+
+                        <Label
+                                text="Сотрудников"
+                                style="-fx-text-fill: #94a3b8;
+                                       -fx-font-size: 12px;"/>
+
+                    </VBox>
+
+                    <VBox
+                            spacing="12"
+                            HBox.hgrow="ALWAYS"
+                            style="-fx-background-color: white;
+                                   -fx-padding: 25;
+                                   -fx-background-radius: 12;">
+
+                        <Label
+                                text="Магазины"
+                                style="-fx-text-fill: #64748b;
+                                       -fx-font-size: 15px;"/>
+
+                        <Label
+                                fx:id="storesCountLabel"
+                                text="0"
+                                style="-fx-text-fill: #9333ea;
+                                       -fx-font-size: 36px;
+                                       -fx-font-weight: bold;"/>
+
+                        <Label
+                                text="Торговых точек"
+                                style="-fx-text-fill: #94a3b8;
+                                       -fx-font-size: 12px;"/>
+
+                    </VBox>
+
+                </HBox>
+
+                <VBox
+                        spacing="15"
+                        style="-fx-background-color: white;
+                               -fx-padding: 30;
+                               -fx-background-radius: 12;">
+
+                    <Label
+                            text="Добро пожаловать!"
+                            style="-fx-font-size: 22px;
+                                   -fx-font-weight: bold;
+                                   -fx-text-fill: #172033;"/>
+
+                    <Label
+                            text="Система управления магазином"
+                            style="-fx-font-size: 16px;
+                                   -fx-text-fill: #475569;"/>
+
+                    <Label
+                            text="Используйте меню слева для управления товарами, продавцами и магазинами. В разделе «Отчёт» можно посмотреть остатки товаров и их общую стоимость."
+                            wrapText="true"
+                            style="-fx-font-size: 14px;
+                                   -fx-text-fill: #64748b;"/>
+
+                </VBox>
+
+                <Region VBox.vgrow="ALWAYS"/>
+
+            </VBox>
+
+        </StackPane>
+    </center>
+
+</BorderPane>
